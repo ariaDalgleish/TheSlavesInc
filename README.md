@@ -1,5 +1,6 @@
 # Plan, Research, Develop and Build a multiplayer PC game.
 
+[Visit YouTube game trailer!](https://youtu.be/iW4Vx8lKBVE)
 <img width="960" height="540" alt="Don&#39;tS&#39;crew&#39;Up!_PitchDeck" src="https://github.com/user-attachments/assets/d8345f4e-c7f7-4d62-9df8-b899b47edd09" />
 Assigned a dangerous mission, you and your crew of trained specialists fight against time to keep your spaceship alive. 
 Stations breaking all around, you have to fix wires, connect pipes, blast asteroids, solve equations and more! 
